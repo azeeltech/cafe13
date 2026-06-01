@@ -1,0 +1,6 @@
+{
+  "name": "Cafe 13",
+  "description": "Experience Patna's most loved gourmet cafe, blending artisanal coffee, swing seating, cozy vibes, and hand-stretched pizzas on Boring Road.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
